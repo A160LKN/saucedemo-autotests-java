@@ -1,5 +1,7 @@
 # SauceDemo Autotests (Java)
 
+> **This project has moved.** The Java and Python suites now live together: [saucedemo-autotests](https://github.com/A160LKN/saucedemo-autotests), folder [`java`](https://github.com/A160LKN/saucedemo-autotests/tree/main/java). This repository is archived.
+
 [![License: MIT](https://img.shields.io/badge/license-MIT-3d5f8a)](LICENSE)
 
 [RU](README.md)
